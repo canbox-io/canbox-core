@@ -10,6 +10,13 @@
     },
     "license": "Apache-2.0",
     "author": "rexlevin",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/canbox-io/canbox-core.git"
+    },
+    "bugs": {
+        "url": "https://github.com/canbox-io/canbox-core/issues"
+    },
     "dependencies": {
         "electron-store": "^8.1.0",
         "log4js": "^6.9.1",
